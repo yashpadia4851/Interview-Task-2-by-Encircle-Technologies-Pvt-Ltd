@@ -1,14 +1,29 @@
+import { useState } from 'react'
 import './App.css'
 import safariLogo from './assets/safari-lodge-logo.png'
 import hamburgerIcon from './assets/group-1421.svg'
 import ImpactSection from './components/ImpactSection'
 import GallerySection from './components/GallerySection'
+import MobileMenu from './components/MobileMenu'
 
 const heroVideoUrl = "https://rare-earth.fra1.cdn.digitaloceanspaces.com/short-videos/Rare%20Earth%20Global%20Hero%20Clip.mp4"
 
 function App() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+
+  const handleMenuOpen = () => {
+    setIsMenuOpen(true)
+  }
+
+  const handleMenuClose = () => {
+    setIsMenuOpen(false)
+  }
+
   return (
     <>
+      {/* Mobile Menu */}
+      <MobileMenu isOpen={isMenuOpen} onClose={handleMenuClose} />
+
       {/* Hero Section */}
       <section className="relative min-h-screen overflow-hidden">
         {/* Background Video */}
@@ -59,6 +74,7 @@ function App() {
               src={hamburgerIcon}
               alt="Menu"
               className="hamburger-icon cursor-pointer"
+              onClick={handleMenuOpen}
             />
 
             {/* Book Now Button */}
