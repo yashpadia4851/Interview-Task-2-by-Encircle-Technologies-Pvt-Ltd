@@ -1,6 +1,7 @@
 import './App.css'
 import safariLogo from './assets/safari-lodge-logo.png'
 import hamburgerIcon from './assets/group-1421.svg'
+import ImpactSection from './components/ImpactSection'
 
 const heroVideoUrl = "https://rare-earth.fra1.cdn.digitaloceanspaces.com/short-videos/Rare%20Earth%20Global%20Hero%20Clip.mp4"
 
@@ -102,6 +103,9 @@ function App() {
           </div>
         </div>
       </section>
+
+      {/* Impact Section */}
+      <ImpactSection />
     </>
   )
 }

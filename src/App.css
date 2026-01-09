@@ -6,6 +6,8 @@
   --font-cormorant: 'Cormorant Garamond', serif;
   --color-brand-cream: #EFEAE4;
   --color-brand-brown: #5E4139;
+  --color-brand-clay: #876249;
+  --color-brand-charcoal: #4C4A44;
 }
 
 @layer components {
@@ -112,9 +114,9 @@
 
   /* Hero Description Text */
   .hero-description {
-    @apply font-normal text-[18px] leading-[26px] tracking-[0%] mb-8 opacity-100;
-    @apply w-[344px] h-[182px];
-    @apply sm:w-[568px] sm:h-[104px];
+    @apply font-normal text-[18px] leading-6.5 tracking-[0%] mb-8 opacity-100;
+    @apply w-86 h-45.5;
+    @apply sm:w-142 sm:h-26;
     font-family: var(--font-alegreya-sans);
     color: var(--color-brand-cream);
   }
@@ -132,5 +134,82 @@
   .our-story-link:active {
     @apply !no-underline;
     color: var(--color-brand-cream);
+  }
+
+  /* Impact Section */
+  .impact-section {
+    @apply pt-24 pb-16 sm:py-24;
+    background-color: var(--color-brand-cream);
+  }
+
+  .impact-image-1 {
+    @apply w-81.5 h-146.5 rounded-lg object-cover;
+  }
+
+  .impact-image-2 {
+    @apply w-76.25 h-75.5 rounded-lg object-cover;
+  }
+
+  .impact-label {
+    @apply font-medium text-[16px] leading-6 tracking-[5%] uppercase;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-charcoal);
+  }
+
+  .impact-heading {
+    @apply font-normal tracking-[2%] opacity-80;
+    @apply text-[25px] leading-[45px];
+    @apply sm:text-[35px] sm:leading-12.5;
+    font-family: var(--font-alegreya);
+    color: var(--color-brand-charcoal);
+    width: 332px;
+  }
+
+  @media (min-width: 640px) {
+    .impact-heading {
+      width: 492px;
+    }
+  }
+
+  .impact-line {
+    @apply hidden sm:block;
+    @apply w-43.75 h-0 border opacity-80 my-6 ml-11.25;
+    border-width: 1px;
+    border-color: var(--color-brand-clay);
+  }
+
+  .impact-description {
+    @apply font-normal text-[18px] tracking-[0%];
+    @apply leading-6.5 sm:leading-6.5;
+    @apply ml-0 sm:ml-11.25;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-charcoal);
+    width: 330px;
+  }
+
+  @media (min-width: 640px) {
+    .impact-description {
+      width: 358px;
+    }
+  }
+
+  .impact-link {
+    @apply font-normal text-[16px] leading-6 tracking-[5%] uppercase;
+    @apply inline-flex items-center no-underline mt-6 ml-0 sm:ml-11.25;
+    @apply w-49.5 h-10 p-3.75 opacity-100;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-clay);
+    border-bottom: 1px solid var(--color-brand-clay); 
+  }
+
+  .impact-link span {
+    @apply w-42 h-2.5;
+  }
+
+  .impact-link:hover,
+  .impact-link:focus,
+  .impact-link:active {
+    @apply !no-underline;
+    color: var(--color-brand-clay);
   }
 }
