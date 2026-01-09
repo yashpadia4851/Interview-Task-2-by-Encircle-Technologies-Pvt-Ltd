@@ -212,4 +212,92 @@
     @apply !no-underline;
     color: var(--color-brand-clay);
   }
+
+  /* Wellness Section */
+  .wellness-section {
+    @apply py-16 sm:py-24;
+    background-color: var(--color-brand-cream);
+  }
+
+  .wellness-label {
+    @apply font-medium text-[16px] leading-6 tracking-[5%] uppercase;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-charcoal);
+  }
+
+  .wellness-heading {
+    @apply font-normal tracking-[2%] opacity-80;
+    @apply text-[25px] leading-[45px];
+    @apply sm:text-[35px] sm:leading-[55px];
+    font-family: var(--font-alegreya);
+    color: var(--color-brand-charcoal);
+    width: 344px;
+  }
+
+  @media (min-width: 640px) {
+    .wellness-heading {
+      width: 492px;
+    }
+  }
+
+  .wellness-image-left-wrapper {
+    @apply relative shrink-0;
+    @apply w-54.25 h-64.25;
+    @apply rounded-lg overflow-hidden;
+  }
+
+  .wellness-image-left {
+    @apply w-full h-full object-cover rounded-lg;
+  }
+
+  .wellness-image-overlay {
+    @apply absolute inset-0 rounded-lg;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
+                linear-gradient(180deg, rgba(0, 0, 0, 0) 57.39%, rgba(0, 0, 0, 0.35) 100%);
+  }
+
+  .wellness-image-right {
+    @apply rounded-lg object-cover;
+    @apply w-full h-75;
+    @apply sm:w-130.75 sm:h-149.75;
+  }
+
+  .wellness-line {
+    @apply w-43.75 h-0 border opacity-80 mb-6;
+    border-width: 1px;
+    border-color: var(--color-brand-clay);
+  }
+
+  .wellness-description {
+    @apply font-normal text-[18px] leading-6.5 tracking-[0%];
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-charcoal);
+    width: 344px;
+  }
+
+  @media (min-width: 640px) {
+    .wellness-description {
+      width: 358px;
+    }
+  }
+
+  .wellness-link {
+    @apply font-normal text-[16px] leading-6 tracking-[5%] uppercase;
+    @apply inline-flex items-center no-underline mt-6;
+    @apply w-49.5 h-10 p-3.75 opacity-100;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-clay);
+    border-bottom: 1px solid var(--color-brand-clay);
+  }
+
+  .wellness-link span {
+    @apply w-42 h-2.5;
+  }
+
+  .wellness-link:hover,
+  .wellness-link:focus,
+  .wellness-link:active {
+    @apply !no-underline;
+    color: var(--color-brand-clay);
+  }
 }
