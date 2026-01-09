@@ -1,18 +1,31 @@
 import './App.css'
 import safariLogo from './assets/safari-lodge-logo.png'
-import leopardBg from './assets/leopard-in-grass.png'
 import hamburgerIcon from './assets/group-1421.svg'
+
+const heroVideoUrl = "https://rare-earth.fra1.cdn.digitaloceanspaces.com/short-videos/Rare%20Earth%20Global%20Hero%20Clip.mp4"
 
 function App() {
   return (
     <>
       {/* Hero Section */}
-      <section
-        className="relative min-h-screen bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${leopardBg})` }}
-      >
+      <section className="relative min-h-screen overflow-hidden">
+        {/* Background Video */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="w-full h-full absolute top-0 left-0 z-[3] object-cover"
+        >
+          <source
+            src={heroVideoUrl}
+            type="video/mp4"
+            className="w-full h-full object-cover block"
+          />
+        </video>
+
         {/* Dark overlay */}
-        <div className="absolute inset-0 bg-grey"></div>
+        <div className="absolute inset-0 bg-black/30"></div>
 
         {/* Navigation */}
         <nav className="relative z-10 flex items-center justify-between px-8 py-6">
@@ -53,34 +66,39 @@ function App() {
           </div>
         </nav>
 
-        {/* Hero Content */}
-        <div className="relative z-10 flex flex-col justify-center min-h-[calc(100vh-100px)] px-8 lg:px-16">
-          {/* Watch Full Video */}
-          <div className="mb-12">
-            <a href="#video" className="watch-video-link">
-              WATCH FULL VIDEO
-              <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-          </div>
-          
+        {/* Watch Full Video - Centered in middle */}
+        <div className="absolute left-8 lg:left-16 top-1/2 -translate-y-1/2 z-10">
+          <a href="#video" className="watch-video-link">
+            WATCH FULL VIDEO
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
 
+        {/* Hero Content - Bottom section */}
+        <div className="relative z-10 flex flex-col justify-end min-h-screen px-8 lg:px-16 pb-16 pt-32">
           {/* Main Heading */}
           <div className="max-w-2xl">
-            <h1 className="hero-heading text-4xl md:text-5xl lg:text-6xl mb-8">
+            <h1 className="hero-heading mb-8">
               Welcome to <em>Safari</em> Your Home Away from Home in the <em>Okavango</em> Delta
             </h1>
 
-            {/* Description */}
-            <p className="font-alegreya-sans text-white/90 text-sm leading-relaxed mb-8 max-w-xl">
-              Safari represents the culmination of a dream shared by three people with a passion for Africa. Together, they have created an ecotourism destination that seamlessly blends luxury in Botswana, and their commitment to not just creating memorable safari experiences, but having a positive impact on local communities.
-            </p>
+            {/* Description Container - Left offset 191px */}
+            <div className="ml-27.75">
+              {/* Horizontal Line */}
+              <div className="hero-description-line"></div>
 
-            {/* Our Story Link */}
-            <a href="#story" className="nav-text text-sm inline-flex items-center gap-2 border-b border-white pb-1">
-              OUR STORY
-            </a>
+              {/* Description */}
+              <p className="hero-description">
+                Safari represents the culmination of a dream shared by three people with a passion for Africa. Together, they have created an ecotourism destination that seamlessly blends luxury in Botswana, and their commitment to not just creating memorable safari experiences, but having a positive impact on local communities.
+              </p>
+
+              {/* Our Story Link */}
+              <a href="#story" className="our-story-link">
+                OUR STORY
+              </a>
+            </div>
           </div>
         </div>
       </section>

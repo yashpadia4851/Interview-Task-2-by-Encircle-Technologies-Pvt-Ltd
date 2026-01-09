@@ -1,135 +1,137 @@
 @import "tailwindcss";
 
+@theme {
+  --font-alegreya-sans: 'Alegreya Sans', sans-serif;
+  --font-alegreya: 'Alegreya', serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --color-brand-cream: #EFEAE4;
+  --color-brand-brown: #5E4139;
+}
+
 @layer components {
   /* Navigation text styling */
   .nav-text {
-    font-family: 'Alegreya Sans', sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
+    @apply font-medium text-base leading-6 uppercase transition-colors duration-200;
+    font-family: var(--font-alegreya-sans);
     letter-spacing: 5%;
-    text-transform: uppercase;
-    /* leading-trim: cap;
-    text-edge: cap; */
-    color: #EFEAE4;
-    transition: color 0.2s ease;
+    color: var(--color-brand-cream);
   }
 
   .nav-text:hover {
-    color: rgba(255, 255, 255, 0.6);
+    @apply text-white/60;
   }
 
   /* Hero section heading */
   .hero-heading {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 400;
-    color: white;
-    line-height: 1.1;
+    @apply font-normal text-white;
+    font-family: var(--font-alegreya);
+    font-size: 45px;
+    line-height: 55px;
+    letter-spacing: 2%;
+    width: 547px;
+    height: 165px;
   }
 
   .hero-heading em {
+    font-family: var(--font-alegreya);
+    font-weight: 400;
     font-style: italic;
+    font-size: 45px;
+    line-height: 55px;
+    letter-spacing: 2%;
   }
 
   /* Font utility classes */
   .font-alegreya-sans {
-    font-family: 'Alegreya Sans', sans-serif;
+    font-family: var(--font-alegreya-sans);
   }
 
   .font-cormorant {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--font-cormorant);
   }
 
   /* Book Now Button */
   .btn-book-now {
-    font-family: 'Alegreya Sans', sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
+    @apply font-medium text-base leading-6 uppercase;
+    @apply bg-white;
+    @apply w-32.25 h-10 rounded-lg;
+    @apply px-6.25 py-3.75;
+    @apply inline-flex items-center justify-center;
+    @apply border border-white no-underline;
+    @apply transition-all duration-300 cursor-pointer;
+    font-family: var(--font-alegreya-sans);
     letter-spacing: 5%;
-    text-transform: uppercase;
-    background-color: white;
-    color: #5E4139;
-    width: 129px;
-    height: 40px;
-    gap: 10px;
-    border-radius: 8px;
-    padding: 15px 25px 15px 25px;
-    opacity: 1;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    border: 1px solid white;
-    transition: all 0.3s ease;
+    color: var(--color-brand-brown);
   }
 
   .btn-book-now:hover {
-    background-color: transparent;
-    color: white;
+    @apply bg-transparent text-white;
   }
 
   /* Hamburger Menu Icon */
   .hamburger-icon {
-    width: 28.5px;
-    height: 19px;
-    opacity: 1;
+    @apply w-[28.5px] h-4.75 opacity-100;
   }
 
   /* Watch Full Video Container */
   .watch-video-container {
-    width: 178.9px;
-    height: 43.2px;
-    opacity: 1;
-    position: absolute;
-    top: 819px;
-    left: 80px;
-    padding: 15px 10px 15px 10px;
-    gap: 10px;
-    border-bottom: 1px solid #EFEAE4;
-    display: flex;
-    align-items: center;
+    @apply w-[178.9px] h-[43.2px] opacity-100;
+    @apply absolute top-204.75 left-20;
+    @apply py-3.75 px-2.5 gap-2.5;
+    @apply flex items-center;
+    border-bottom: 1px solid var(--color-brand-cream);
   }
 
   /* Watch Full Video Link */
   .watch-video-link {
-    font-family: 'Alegreya Sans', sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 24px;
+    @apply font-medium text-base leading-6 uppercase;
+    @apply w-[158.9px] h-[13.2px] opacity-100;
+    @apply gap-2.5;
+    @apply no-underline inline-flex items-center cursor-pointer;
+    font-family: var(--font-alegreya-sans);
     letter-spacing: 5%;
-    text-transform: uppercase;
-    /* leading-trim: cap;
-    text-edge: cap; */
-    width: 158.9px;
-    height: 13.2px;
-    opacity: 1;
-    gap: 10px;
-    color: #EFEAE4;
-    text-decoration: none !important;
-    display: inline-flex;
-    align-items: center;
-    cursor: pointer;
+    color: var(--color-brand-cream);
   }
 
   .watch-video-link:hover,
   .watch-video-link:focus,
   .watch-video-link:active {
-    color: #EFEAE4;
-    text-decoration: none !important;
+    @apply !no-underline;
+    color: var(--color-brand-cream);
   }
 
   /* Logo */
   .logo {
-    width: 136px;
-    height: 13px;
-    opacity: 1;
+    @apply w-34 h-3.25 opacity-100;
+    @apply lg:w-[192.27px] lg:h-[18.37px];
   }
 
-  @media (min-width: 1024px) {
-    .logo {
-      width: 192.27px;
-      height: 18.37px;
-    }
+  /* Hero Description Line */
+  .hero-description-line {
+    @apply w-38.5 h-0 border opacity-80 mb-6;
+    border-color: var(--color-brand-cream);
+  }
+
+  /* Hero Description Text */
+  .hero-description {
+    @apply font-normal text-[18px] leading-[26px] tracking-[0%] mb-8;
+    @apply w-[568px] h-[104px] opacity-100;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-cream);
+  }
+
+  /* Our Story Link */
+  .our-story-link {
+    @apply font-normal text-[18px] leading-6.5 tracking-[0%] uppercase inline-flex items-center pb-1 no-underline;
+    font-family: var(--font-alegreya-sans);
+    color: var(--color-brand-cream);
+    border-bottom: 1px solid var(--color-brand-cream);
+  }
+
+  .our-story-link:hover,
+  .our-story-link:focus,
+  .our-story-link:active {
+    @apply !no-underline;
+    color: var(--color-brand-cream);
   }
 }
