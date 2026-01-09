@@ -37,7 +37,7 @@ function App() {
           {/* Right side - Nav Links, Menu & Book Now */}
           <div className="flex items-center gap-8">
             {/* Navigation Links */}
-            <div className="hidden lg:flex items-center gap-8">
+            <div className="hidden sm:flex items-center gap-8">
               <a href="#accommodation" className="nav-text">
                 ACCOMMODATION
               </a>
@@ -67,7 +67,7 @@ function App() {
         </nav>
 
         {/* Watch Full Video - Centered in middle */}
-        <div className="absolute left-8 lg:left-16 top-1/2 -translate-y-1/2 z-10">
+        <div className="absolute left-8 sm:left-16 top-[40%] -translate-y-1/2 z-10">
           <a href="#video" className="watch-video-link">
             WATCH FULL VIDEO
             <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -77,15 +77,15 @@ function App() {
         </div>
 
         {/* Hero Content - Bottom section */}
-        <div className="relative z-10 flex flex-col justify-end min-h-screen px-8 lg:px-16 pb-16 pt-32">
+        <div className="relative z-10 flex flex-col justify-end min-h-screen px-8 sm:px-16 sm:pb-16 pt-32">
           {/* Main Heading */}
           <div className="max-w-2xl">
-            <h1 className="hero-heading mb-8">
+            <h1 className="hero-heading">
               Welcome to <em>Safari</em> Your Home Away from Home in the <em>Okavango</em> Delta
             </h1>
 
-            {/* Description Container - Left offset 191px */}
-            <div className="ml-27.75">
+            {/* Description Container - Left offset 191px on desktop only */}
+            <div className="sm:ml-27.75">
               {/* Horizontal Line */}
               <div className="hero-description-line"></div>
 

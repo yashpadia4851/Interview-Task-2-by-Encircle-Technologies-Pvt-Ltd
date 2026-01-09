@@ -23,22 +23,19 @@
 
   /* Hero section heading */
   .hero-heading {
-    @apply font-normal text-white;
+    @apply font-normal text-white opacity-100;
+    @apply w-86 h-45;
+    @apply text-[35px] leading-11.25 tracking-[2%];
+    @apply sm:w-136.75 sm:h-41.25;
+    @apply sm:text-[45px] sm:leading-11.25;
     font-family: var(--font-alegreya);
-    font-size: 45px;
-    line-height: 55px;
-    letter-spacing: 2%;
-    width: 547px;
-    height: 165px;
   }
 
   .hero-heading em {
+    @apply font-normal italic;
+    @apply text-[35px] leading-11.25 tracking-[2%];
+    @apply sm:text-[45px] sm:leading-11.25;
     font-family: var(--font-alegreya);
-    font-weight: 400;
-    font-style: italic;
-    font-size: 45px;
-    line-height: 55px;
-    letter-spacing: 2%;
   }
 
   /* Font utility classes */
@@ -103,19 +100,21 @@
   /* Logo */
   .logo {
     @apply w-34 h-3.25 opacity-100;
-    @apply lg:w-[192.27px] lg:h-[18.37px];
+    @apply sm:w-[192.27px] sm:h-[18.37px];
   }
 
-  /* Hero Description Line */
+  /* Hero Description Line - Hidden on mobile, visible on lg */
   .hero-description-line {
+    @apply hidden sm:block;
     @apply w-38.5 h-0 border opacity-80 mb-6;
     border-color: var(--color-brand-cream);
   }
 
   /* Hero Description Text */
   .hero-description {
-    @apply font-normal text-[18px] leading-[26px] tracking-[0%] mb-8;
-    @apply w-[568px] h-[104px] opacity-100;
+    @apply font-normal text-[18px] leading-[26px] tracking-[0%] mb-8 opacity-100;
+    @apply w-[344px] h-[182px];
+    @apply sm:w-[568px] sm:h-[104px];
     font-family: var(--font-alegreya-sans);
     color: var(--color-brand-cream);
   }
