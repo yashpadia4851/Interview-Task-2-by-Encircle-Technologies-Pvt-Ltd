@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@layer components {
+  /* Navigation text styling */
+  .nav-text {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+    /* leading-trim: cap;
+    text-edge: cap; */
+    color: #EFEAE4;
+    transition: color 0.2s ease;
+  }
+
+  .nav-text:hover {
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  /* Hero section heading */
+  .hero-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    color: white;
+    line-height: 1.1;
+  }
+
+  .hero-heading em {
+    font-style: italic;
+  }
+
+  /* Font utility classes */
+  .font-alegreya-sans {
+    font-family: 'Alegreya Sans', sans-serif;
+  }
+
+  .font-cormorant {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  /* Book Now Button */
+  .btn-book-now {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+    background-color: white;
+    color: #5E4139;
+    width: 129px;
+    height: 40px;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 15px 25px 15px 25px;
+    opacity: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid white;
+    transition: all 0.3s ease;
+  }
+
+  .btn-book-now:hover {
+    background-color: transparent;
+    color: white;
+  }
+
+  /* Hamburger Menu Icon */
+  .hamburger-icon {
+    width: 28.5px;
+    height: 19px;
+    opacity: 1;
+  }
+
+  /* Watch Full Video Container */
+  .watch-video-container {
+    width: 178.9px;
+    height: 43.2px;
+    opacity: 1;
+    position: absolute;
+    top: 819px;
+    left: 80px;
+    padding: 15px 10px 15px 10px;
+    gap: 10px;
+    border-bottom: 1px solid #EFEAE4;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Watch Full Video Link */
+  .watch-video-link {
+    font-family: 'Alegreya Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+    /* leading-trim: cap;
+    text-edge: cap; */
+    width: 158.9px;
+    height: 13.2px;
+    opacity: 1;
+    gap: 10px;
+    color: #EFEAE4;
+    text-decoration: none !important;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .watch-video-link:hover,
+  .watch-video-link:focus,
+  .watch-video-link:active {
+    color: #EFEAE4;
+    text-decoration: none !important;
+  }
+
+  /* Logo */
+  .logo {
+    width: 136px;
+    height: 13px;
+    opacity: 1;
+  }
+
+  @media (min-width: 1024px) {
+    .logo {
+      width: 192.27px;
+      height: 18.37px;
+    }
+  }
+}
